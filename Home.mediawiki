@@ -1,8 +1,8 @@
-h2. 릴리즈 상태
+= 릴리즈 상태 =
 * 최신버전 : 1.067
 * 다운로드 : https://github.com/clover3/isb/blob/master/release/isb.apk
 
-== 릴리즈 노트 == 
+= 릴리즈 노트 =
 * [[1.066]]
 * [[1.064]]
 * [[1.063]]
