@@ -1,6 +1,6 @@
 == Latest Release ==
 * 최신버전 : 1.067
-* 다운로드 : https://github.com/clover3/isb/blob/master/release/isb.apk
+* [https://github.com/clover3/isb/raw/master/release/isb.apk 최신버전 다운로드]
 
 == Release Note ==
 
