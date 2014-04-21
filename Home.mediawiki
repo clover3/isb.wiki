@@ -3,6 +3,7 @@
 * 다운로드 : https://github.com/clover3/isb/blob/master/release/isb.apk
 
 = Release Note =
+* [[1.067]]
 * [[1.066]]
 * [[1.064]]
 * [[1.063]]
