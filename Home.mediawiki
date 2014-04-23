@@ -1,9 +1,10 @@
 == Latest Release ==
-* 최신버전 : 1.067
-* '''[https://github.com/clover3/isb/releases/download/1.067/Isb.apk 다운로드]'''
+* 최신버전 : 1.068
+* '''[https://github.com/clover3/isb/releases/download/1.068/Isb.apk 다운로드]'''
 
 == Release Note ==
-
+=== 1.068 ==
+* 글 로딩시의 애니메이션 제거
 === 1.067 ===
 * 좌우 스크롤로 다음 글 보기 기능 추가
 * 다음 글 보기 버튼 변경
