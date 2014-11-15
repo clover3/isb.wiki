@@ -1,12 +1,18 @@
 == Latest Release ==
-* 최신버전 : 1.074
-* '''[https://github.com/clover3/isb/releases/download/1.074/Isb.apk 다운로드]'''
+* 최신버전 : 1.1.02
+* '''[https://github.com/clover3/isb/releases/download/1.1.02/Isb.apk 다운로드]'''
 
 == Release Note ==
 
-=== 1.1.?? === 
-* 다음 글로 넘길 때 다음 글이 없어도 No more threads!를 띄우지 않던 버그 수정
+=== 1.1.02 === 
+기능 추가
+* 댓글에 URL 이 있으면 링크로 표시
+* s/a 보드의 글분류 추가
+* 대괄호를 이용한 글분류 표시 기능 : s/j 보드를 읽으시는 대부분의 분들에 대해서 적용
 
+Bug Fix
+* 마지막 글이 highlight 처리 되었을 때 다음글 누르면 no more thread가 안 뜸
+* 글 삭제 확인창의 오타 수정 (cancle -> cancel)
 === 1.1.01 === 
 * UI 변경
 * 미완성
