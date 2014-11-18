@@ -1,8 +1,11 @@
 == Latest Release ==
-* 최신버전 : 1.1.02
-* '''[https://github.com/clover3/isb/releases/download/1.1.02/Isb.apk 다운로드]'''
+* 최신버전 : 1.1.03
+* '''[https://github.com/clover3/isb/releases/download/1.1.03/Isb.apk 다운로드]'''
 
 == Release Note ==
+
+=== 1.1.03 === 
+* s/a 보드의 글분류 추가
 
 === 1.1.02 === 
 기능 추가
