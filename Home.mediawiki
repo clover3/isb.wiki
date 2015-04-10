@@ -1,8 +1,14 @@
 == Latest Release ==
-* 최신버전 : 1.1.03
-* '''[https://github.com/clover3/isb/releases/download/1.1.03/Isb.apk 다운로드]'''
+* 최신버전: 1.1.10
+* '''[https://github.com/clover3/isb/releases/download/1.1.10/Isb.apk 다운로드]'''
 
 == Release Note ==
+
+=== 1.1.10 ===
+ * Timeout으로 연결이 끊기지 않음
+ * Toggle Myboard를 선택하면 색깔이 바로 파란색으로 바뀜
+ * Search New Posts를 하였을 때 가끔 새 글이 검색되지 않는 버그를 수정
+ * 글 내용에 복붙된 댓글을 구별
 
 === 1.1.03 === 
 * s/a 보드의 글분류 추가
@@ -69,4 +75,3 @@ UI Customizing
 * 마지막 게시물에서 다음글보기를 누르면 숫자가 올라가는 버그 수정
 * 글 읽을때 처음 공백문자를 지우고 보여주는 버그
 * * 처음과 끝의 공백 라인만 지우고 공백문자는 유지하도록 수정
-
