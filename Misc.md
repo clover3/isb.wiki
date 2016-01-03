@@ -1,5 +1,9 @@
-== Isb BBS 설치 ==
+### Android Studio Migration 
 
-#. 다운로드
-#. 폴더 만들기
-#. 
+* Encoding 문제 : http://hskstorage.blogspot.kr/2015/05/android-android-studio.html
+
+### Isb BBS 설치 
+
+1. 다운로드
+1. 폴더 만들기
+1. 
