@@ -6,4 +6,4 @@
 
 1. 다운로드
 1. 폴더 만들기
-1. 
+1. sudo apt-get install libc6-i386 lib32stdc++6 lib32gcc1 lib32ncurses5 lib32z1
