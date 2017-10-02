@@ -1,4 +1,4 @@
-== Release Note ==
+== Patch Note ==
 [[Patch Note]]
 
 === Misc ===
